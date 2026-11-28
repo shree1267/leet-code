@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/shree1267/leet-code/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/shree1267/leet-code/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/shree1267/leet-code/tree/master/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/shree1267/leet-code/tree/master/0010-regular-expression-matching) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shree1267/leet-code/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Breadth-First Search
 |  |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shree1267/leet-code/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/shree1267/leet-code/tree/master/0010-regular-expression-matching) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/shree1267/leet-code/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Manacher
 |  |
@@ -102,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shree1267/leet-code/tree/master/0004-median-of-two-sorted-arrays) |
+## Recursion
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/shree1267/leet-code/tree/master/0010-regular-expression-matching) |
 <!---LeetCode Topics End-->
