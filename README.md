@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shree1267/leet-code/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/shree1267/leet-code/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shree1267/leet-code/tree/master/0017-letter-combinations-of-a-phone-number) |
 ## Stack
 |  |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/shree1267/leet-code/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/shree1267/leet-code/tree/master/0008-string-to-integer-atoi) |
 | [0010-regular-expression-matching](https://github.com/shree1267/leet-code/tree/master/0010-regular-expression-matching) |
+| [0012-integer-to-roman](https://github.com/shree1267/leet-code/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shree1267/leet-code/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shree1267/leet-code/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Breadth-First Search
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/shree1267/leet-code/tree/master/0012-integer-to-roman) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shree1267/leet-code/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/shree1267/leet-code/tree/master/3360-stone-removal-game) |
 ## Design
