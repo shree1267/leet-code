@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/shree1267/leet-code/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/shree1267/leet-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/shree1267/leet-code/tree/master/0015-3sum) |
+| [1202-smallest-string-with-swaps](https://github.com/shree1267/leet-code/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shree1267/leet-code/tree/master/1352-product-of-the-last-k-numbers) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/shree1267/leet-code/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/shree1267/leet-code/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/shree1267/leet-code/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/shree1267/leet-code/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shree1267/leet-code/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [1202-smallest-string-with-swaps](https://github.com/shree1267/leet-code/tree/master/1202-smallest-string-with-swaps) |
 ## Stack
 |  |
 | ------- |
@@ -32,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/shree1267/leet-code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/shree1267/leet-code/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/shree1267/leet-code/tree/master/0101-symmetric-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/shree1267/leet-code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shree1267/leet-code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Tree
 |  |
@@ -48,12 +51,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/shree1267/leet-code/tree/master/0010-regular-expression-matching) |
 | [0012-integer-to-roman](https://github.com/shree1267/leet-code/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shree1267/leet-code/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [1202-smallest-string-with-swaps](https://github.com/shree1267/leet-code/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shree1267/leet-code/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/shree1267/leet-code/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/shree1267/leet-code/tree/master/0101-symmetric-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/shree1267/leet-code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shree1267/leet-code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Math
 |  |
@@ -101,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/shree1267/leet-code/tree/master/0015-3sum) |
+| [1202-smallest-string-with-swaps](https://github.com/shree1267/leet-code/tree/master/1202-smallest-string-with-swaps) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/shree1267/leet-code/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -121,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/shree1267/leet-code/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/shree1267/leet-code/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
