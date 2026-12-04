@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shree1267/leet-code/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [1202-smallest-string-with-swaps](https://github.com/shree1267/leet-code/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shree1267/leet-code/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shree1267/leet-code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shree1267/leet-code/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/shree1267/leet-code/tree/master/0015-3sum) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shree1267/leet-code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
