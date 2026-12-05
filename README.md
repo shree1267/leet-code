@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shree1267/leet-code/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/shree1267/leet-code/tree/master/0015-3sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/shree1267/leet-code/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shree1267/leet-code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -148,4 +149,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shree1267/leet-code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/shree1267/leet-code/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
