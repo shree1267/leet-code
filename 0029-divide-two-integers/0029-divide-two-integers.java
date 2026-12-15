@@ -1,33 +1,25 @@
 class Solution {
     public int divide(int dividend, int divisor) {
-        if(dividend == divisor) return 1;
+        if (dividend == Integer.MIN_VALUE && divisor == -1) return Integer.MAX_VALUE;
+        if (dividend == Integer.MIN_VALUE && divisor == 1) return Integer.MIN_VALUE;
 
-        boolean sign = true;
+        boolean negative = (dividend < 0) ^ (divisor < 0);
 
-        if(dividend < 0 && divisor > 0) sign = false;
-        if(dividend > 0 && divisor < 0) sign = false;
+        long absDividend = Math.abs((long) dividend);
+        long absDivisor = Math.abs((long) divisor);
 
-        long n = Math.abs((long)dividend);
-        long d = Math.abs((long)divisor);
+        int quotient = 0;
 
-        long ans = 0;
-
-        while(n >= d) {
-            int cnt = 0;
-
-            while(n >= d << (cnt + 1)) {
-                cnt++;
+        while (absDividend >= absDivisor) {
+            long tempDivisor = absDivisor, multiple = 1;
+            while (absDividend >= (tempDivisor << 1)) {
+                tempDivisor <<= 1;
+                multiple <<= 1;
             }
-
-            ans += (1L << cnt);
-            n -= (d << cnt);
+            absDividend -= tempDivisor;
+            quotient += multiple;
         }
 
-        long result = sign ? ans : -ans;
-
-        if(result > Integer.MAX_VALUE) return Integer.MAX_VALUE;
-        if(result < Integer.MIN_VALUE) return Integer.MIN_VALUE;
-
-        return (int)result;
+        return negative ? -quotient : quotient;
     }
 }
