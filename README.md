@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/shree1267/leet-code/tree/master/0032-longest-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/shree1267/leet-code/tree/master/0094-binary-tree-inorder-traversal) |
 ## Tree
 |  |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/shree1267/leet-code/tree/master/0010-regular-expression-matching) |
 | [0012-integer-to-roman](https://github.com/shree1267/leet-code/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shree1267/leet-code/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0032-longest-valid-parentheses](https://github.com/shree1267/leet-code/tree/master/0032-longest-valid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/shree1267/leet-code/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shree1267/leet-code/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shree1267/leet-code/tree/master/3884-first-matching-character-from-both-ends) |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shree1267/leet-code/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/shree1267/leet-code/tree/master/0010-regular-expression-matching) |
+| [0032-longest-valid-parentheses](https://github.com/shree1267/leet-code/tree/master/0032-longest-valid-parentheses) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/shree1267/leet-code/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Manacher
 |  |
@@ -160,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/shree1267/leet-code/tree/master/0029-divide-two-integers) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/shree1267/leet-code/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
