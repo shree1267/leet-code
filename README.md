@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/shree1267/leet-code/tree/master/0012-integer-to-roman) |
+| [0029-divide-two-integers](https://github.com/shree1267/leet-code/tree/master/0029-divide-two-integers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shree1267/leet-code/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/shree1267/leet-code/tree/master/3360-stone-removal-game) |
 ## Design
@@ -155,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shree1267/leet-code/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0025-reverse-nodes-in-k-group](https://github.com/shree1267/leet-code/tree/master/0025-reverse-nodes-in-k-group) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/shree1267/leet-code/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
